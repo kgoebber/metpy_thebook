@@ -1,9 +1,6 @@
 # Review of Surface Station Models
 
 ## SURFACE STATION MODEL
-<!-- <p align="center">
-<img src="../images/surface_station_model.png" width="300" height="300">
-</p> -->
 
 ```{figure} ../../images/surface_station_model.png
 :alt: surface station model
