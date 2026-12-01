@@ -204,7 +204,7 @@ project:
         - file: appendix/surface_data_access.md
         - file: appendix/upperair_data_access.md
         - file: appendix/gridded_archive_data_access.ipynb
-        - file: appendix/working_with_NAM_data.ipynb
+        - file: appendix/working_with_RRFS_data.ipynb
         - file: appendix/metpy_declarative_details.md
           children:
             - file: appendix/metpy_declarative_plotobs.md

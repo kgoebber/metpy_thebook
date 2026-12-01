@@ -8,6 +8,7 @@
 :height: 300px
 :align: center
 :name: sfc_station_model
+:alt: This image displays the common meteorological parameters that are plotted around a surface station model.
 
 This is the example station model, each element is described below.
 ```

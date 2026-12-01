@@ -27,6 +27,7 @@ to work within this text-based environment.
 :width: 750px
 :align: center
 :name: launchterminal
+:alt: This image displays the usual starting environment for a Jupyter lab environment and highlights what and where to click to launch a terminal window.
 
 An annotated image illustrating what to click to launch a terminal window
 through th Jupyter Lab environment.

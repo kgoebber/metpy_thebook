@@ -22,6 +22,7 @@ used by the Linux operating system are stored.
 :width: 750px
 :align: center
 :name: directorystructure
+:alt: This image gives an example of a directory tree structure.
 
  An example of a directory tree structure of a fictional Linux
  machine.

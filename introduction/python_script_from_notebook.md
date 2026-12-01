@@ -14,6 +14,7 @@ script or automatically save it to a download folder (e.g., `/home/<username>/Do
 :width: 700px
 :align: center
 :name: notebooktoscript
+:alt: This image displays where to click to save a Juptyer Notebook as an executable script file within the typical JupyterLab environment.
 
  An illustration of the clicks to save a Jupyter Notebook to an executable script file.
 ```
