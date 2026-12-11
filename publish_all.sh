@@ -6,7 +6,7 @@
 #
 
 # Create Full Jupyter Book as HTML
-jupyter book build --html --execute
+BASE_URL="/metpy_thebook" jupyter book build --html --execute
 
 # Publish Webpage via ghp
 ghp-import -n -p -f _build/html
