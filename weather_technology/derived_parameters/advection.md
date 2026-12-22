@@ -6,14 +6,14 @@ temperature to be attributable to two different parts, a local time rate
 of change and an advective component.
 
 $$
-\frac{\text{DT}}{\text{Dt}} = \frac{\partial T}{\partial t} + 
+\frac{\text{DT}}{\text{Dt}} = \frac{partial T}{partial t} + 
 \overrightarrow{u} \bullet \nabla T = \frac{\Delta T}{\Delta t} + 
 u\frac{\Delta T}{\Delta x} + v\frac{\Delta T}{\Delta y}
 $$
 
 The second term (boxed) on the right-hand side of the equation is the
 advective term. This basically states that the wind (*u, v*) will push
-the temperature gradient ($\nabla T = \bigg <\frac{\Delta T}{\Delta x}, \frac{\Delta T}{\Delta y} \bigg >$)
+the temperature gradient ($\nabla T = chevron.l \frac{\Delta T}{\Delta x}, \frac{\Delta T}{\Delta y} chevron.r $)
 around. Depending on the orientation of the temperature gradient and the wind speed and
 direction we can get warm or cold air advection to occur over a region.
 Let's look at this schematically to get a better understanding.

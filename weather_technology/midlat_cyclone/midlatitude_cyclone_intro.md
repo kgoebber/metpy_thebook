@@ -7,8 +7,8 @@ meteorological lexicon did not have cold or warm fronts, or the idea
 that mid-latitude cyclones evolved through a life cycle. In many
 different scientific disciplines one can learn about the life cycle of
 cells, animals, stars, etc. This advancement in meteorological knowledge
-did not come out of nowhere. Throughout the latter parts of the 19^th^
-century and the beginning of the 20^th^, many meteorological researchers
+did not come out of nowhere. Throughout the latter parts of the 19<sup>th</sup>
+century and the beginning of the 20<sup>th</sup>, many meteorological researchers
 were slowly modifying the way we view the atmosphere, but it was the
 work of the Bergen School that solidified this evolving view.
 

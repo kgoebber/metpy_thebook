@@ -23,7 +23,7 @@ regarding map analysis.
 
 ---
 
-## **Surface**
+## Surface
 | Parameter | Contour Interval | Color | Style |
 | - | - | - | - |
 | Mean Sea Level Pressure (MSLP) | 4 mb centered on 1000 mb (e.g., 984, 988, 992, 996, 1000, 1004, 1008) | Black | Solid |

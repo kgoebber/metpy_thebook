@@ -1,6 +1,6 @@
 # Review of Surface Station Models
 
-## SURFACE STATION MODEL
+## Surface Station Model
 
 ```{figure} ../../images/surface_station_model.png
 :alt: surface station model

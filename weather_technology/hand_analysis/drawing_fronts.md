@@ -46,6 +46,3 @@ attempting to locate fronts.
 
 10. *local/topographic effects*
     -   Wind blowing through river valleys, etc.
-
-```{bibliography}
-```

@@ -8,7 +8,7 @@ the contour. In particular, pay close attention to the geopotential height param
 
 ---
 
-## **850 hPa**
+## 850 hPa
 
 | Parameter | Contour Interval | Color | Style |
 | - | - | - | - |
@@ -23,7 +23,7 @@ colors as the moisture content increases (e.g., higher values of mixing ratio).
 
 ---
 
-## **700 hPa**
+## 700 hPa
 
 | Parameter | Contour Interval | Color | Style |
 | - | - | - | - |
@@ -38,7 +38,7 @@ darker green colors as the moisture content increases (e.g., lower values of dew
 
 ---
 
-## **500 hPa**
+## 500 hPa
 
 | Parameter | Contour Interval | Color | Style |
 | - | - | - | - |
@@ -56,7 +56,7 @@ You may use orange (or some color other than blue or purple) for the strongest w
 
 ---
 
-## **300 hPa**
+## 300 hPa
 
 | Parameter | Contour Interval | Color | Style |
 | - | - | - | - |

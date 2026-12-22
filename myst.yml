@@ -11,14 +11,16 @@ project:
   keywords: [metpy, python, meteorology, weather]
   github: https://github.com/kgoebber/metpy_thebook
   copyright: '2026'
+  bibliography: references.bib
   edit_url: null
   settings:
     output_matplotlib_strings: 'remove'
     output_stderr: remove-warn
   exports:
-    - format: pdf
+    - format: typst
+      template: https://github.com/rowanc1/typst-book.git
       output: exports/metpy_book.pdf
-      template: plain_latex_book
+      id: output-pdf
   numbering:
     title: false
     equations: false

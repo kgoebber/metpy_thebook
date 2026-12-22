@@ -24,12 +24,12 @@ options go the Matplotlib help pages for
 
 ## Common (Good) Options
 
-### **dpi**
+**dpi**
   * This setting is to allow you to specify a "dots per inch",
     which will give you a nicer looking image with a higher value. Common
     value to get a good image is 150.
 
-### **bbox_inches**
+**bbox_inches**
   * This setting is set to 'tight' to remove excessive
     white space surrounding the image. It is best that this always be set to
     True (the default is false).
